@@ -1,0 +1,15 @@
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 2rem auto;
+}
+
+label {
+  margin-bottom: 1rem;
+}
+
+button {
+  width: 100px;
+  align-self: flex-end;
+}
